@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique PERLA مستغانم | بوتيك بيرلا - أزياء وملابس عصرية</title>
+    <meta name="description" content="بوتيك بيرلا مستغانم - تألقي بأجمل الأزياء والملابس العصرية. فساتين أنيقة، ملابس كاجوال، معاطف شيك وإكسسوارات فاخرة.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rose_gold: {
+                            50: '#fdf6f0',
+                            100: '#f9e8d8',
+                            200: '#f2ccaa',
+                            300: '#e9ad78',
+                            400: '#e0934f',
+                            500: '#d4843a',
+                            600: '#b86a2d',
+                            700: '#995226',
+                            800: '#7d4324',
+                            900: '#663921',
+                        },
+                        cream: {
+                            50: '#fefdfb',
+                            100: '#fdf9f3',
+                            200: '#faf2e5',
+                            300: '#f5e6d0',
+                        },
+                        slate_custom: '#1e293b',
+                        emerald_whatsapp: '#25D366',
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Cairo', sans-serif; background-color: #fdf9f3; color: #1e293b; overflow-x: hidden; }
+        .font-playfair { font-family: 'Playfair Display', serif; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #fdf9f3; }
+        ::-webkit-scrollbar-thumb { background: #e0934f; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #d4843a; }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .animate-fade-in-up { animation: fadeInUp 0.8s ease-out forwards; }
+        .animate-fade-in-down { animation: fadeInDown 0.8s ease-out forwards; }
+        .animate-fade-in { animation: fadeIn 1s ease-out forwards; }
+        .animate-scale-in { animation: scaleIn 0.6s ease-out forwards; }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        .animate-slide-right { animation: slideInRight 0.8s ease-out forwards; }
+        .animate-slide-left { animation: slideInLeft 0.8s ease-out forwards; }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+        .delay-600 { animation-delay: 0.6s; }
+
+        /* Shimmer text effect */
+        .shimmer-text {
+            background: linear-gradient(90deg, #d4843a, #e9ad78, #f2ccaa, #e9ad78, #d4843a);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 4s linear infinite;
+        }
+
+        /* Hero parallax overlay */
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(253,249,243,0.92) 0%, rgba(253,249,243,0.7) 40%, rgba(253,249,243,0.3) 100%);
+        }
+
+        /* Card hover effects */
+        .collection-card {
+            transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .collection-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 25px 60px -12px rgba(212, 132, 58, 0.25), 0 10px 20px -8px rgba(30, 41, 59, 0.1);
+        }
+        .collection-card:hover .card-image {
+            transform: scale(1.08);
+        }
+        .collection-card:hover .card-overlay {
+            opacity: 1;
+        }
+        .card-image {
+            transition: transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .card-overlay {
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+
+        /* Button hover effects */
+        .btn-rose-gold {
+            background: linear-gradient(135deg, #d4843a, #e0934f, #e9ad78);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-rose-gold::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -100%; width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s ease;
+        }
+        .btn-rose-gold:hover::before {
+            left: 100%;
+        }
+        .btn-rose-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -5px rgba(212, 132, 58, 0.5);
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            transition: all 0.4s ease;
+        }
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px -5px rgba(37, 211, 102, 0.5);
+        }
+
+        /* Floating WhatsApp button */
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 28px;
+            left: 28px;
+            z-index: 9999;
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #25D366;
+            color: white;
+            font-size: 30px;
+            box-shadow: 0 6px 24px rgba(37, 211, 102, 0.45);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .floating-whatsapp:hover {
+            transform: scale(1.12);
+            box-shadow: 0 8px 32px rgba(37, 211, 102, 0.6);
+        }
+        .floating-whatsapp .pulse-ring {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 2px solid #25D366;
+            animation: pulse-ring 1.8s ease-out infinite;
+        }
+
+        /* Navbar glass effect */
+        .navbar-glass {
+            background: rgba(253, 249, 243, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(212, 132, 58, 0.15);
+            transition: all 0.4s ease;
+        }
+        .navbar-glass.scrolled {
+            box-shadow: 0 4px 30px rgba(30, 41, 59, 0.08);
+        }
+
+        /* Nav link underline effect */
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #d4843a, #e9ad78);
+            transition: width 0.3s ease;
+            border-radius: 2px;
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        .nav-link:hover { color: #d4843a; }
+
+        /* Star rating */
+        .star-rating { color: #e0934f; }
+
+        /* Section divider */
+        .section-divider {
+            width: 80px;
+            height: 3px;
+            background: linear-gradient(90deg, #d4843a, #e9ad78);
+            border-radius: 3px;
+            margin: 0 auto;
+        }
+
+        /* Info card */
+        .info-card {
+            transition: all 0.4s ease;
+            border: 1px solid rgba(212, 132, 58, 0.12);
+        }
+        .info-card:hover {
+            border-color: rgba(212, 132, 58, 0.35);
+            box-shadow: 0 8px 30px rgba(212, 132, 58, 0.1);
+            transform: translateY(-4px);
+        }
+
+        /* Mobile menu */
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .mobile-menu.open {
+            transform: translateX(0);
+        }
+
+        /* Scroll reveal */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Badge glow */
+        .badge-glow {
+            box-shadow: 0 0 12px rgba(224, 147, 79, 0.4);
+        }
+
+        /* Map container */
+        .map-container {
+            border: 2px solid rgba(212, 132, 58, 0.2);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        /* Gradient border effect */
+        .gradient-border {
+            position: relative;
+        }
+        .gradient-border::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            padding: 2px;
+            background: linear-gradient(135deg, #d4843a, #e9ad78, #f2ccaa, #e9ad78, #d4843a);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+        }
+
+        /* Heart icon animation */
+        .heart-icon {
+            transition: all 0.3s ease;
+        }
+        .heart-icon:hover {
+            color: #e74c3c;
+            transform: scale(1.2);
+        }
+        .heart-icon.liked {
+            color: #e74c3c;
+        }
+
+        /* Loading skeleton for images */
+        .img-skeleton {
+            background: linear-gradient(90deg, #f5e6d0 25%, #faf2e5 50%, #f5e6d0 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+        }
+    </style>
+</head>
+<body class="font-cairo">
+
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar" class="navbar-glass fixed top-0 left-0 right-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-18 md:h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-2 group">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose_gold-500 to-rose_gold-300 flex items-center justify-center text-white font-playfair font-bold text-lg shadow-md group-hover:shadow-lg transition-shadow">
+                        P
+                    </div>
+                    <div class="flex flex-col leading-tight">
+                        <span class="font-playfair text-lg md:text-xl font-semibold text-slate_custom tracking-wide">Boutique PERLA</span>
+                        <span class="text-[10px] md:text-xs text-rose_gold-500 font-medium -mt-0.5">مستغانم</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="nav-link active text-sm font-semibold text-slate_custom">الرئيسية</a>
+                    <a href="#collections" class="nav-link text-sm font-semibold text-slate_custom">المجموعات</a>
+                    <a href="#new-arrivals" class="nav-link text-sm font-semibold text-slate_custom">وصل حديثاً</a>
+                    <a href="#location" class="nav-link text-sm font-semibold text-slate_custom">الموقع</a>
+                    <a href="#contact" class="nav-link text-sm font-semibold text-slate_custom">اتصل بنا</a>
+                </div>
+
+                <!-- Desktop CTA -->
+                <div class="hidden md:flex items-center gap-3">
+                    <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85"
+                       target="_blank"
+                       class="btn-whatsapp text-white text-sm font-semibold px-5 py-2.5 rounded-full flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i>
+                        تواصل معنا
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 rounded-lg hover:bg-rose_gold-50 transition-colors" aria-label="القائمة">
+                    <span class="menu-line w-6 h-0.5 bg-slate_custom rounded transition-all duration-300"></span>
+                    <span class="menu-line w-6 h-0.5 bg-slate_custom rounded transition-all duration-300"></span>
+                    <span class="menu-line w-4 h-0.5 bg-slate_custom rounded transition-all duration-300 mr-auto"></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="menuOverlay" class="fixed inset-0 bg-black/40 z-50 hidden opacity-0 transition-opacity duration-300"></div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="mobile-menu fixed top-0 right-0 w-80 max-w-[85vw] h-full bg-cream-50 z-50 shadow-2xl">
+        <div class="p-6">
+            <div class="flex items-center justify-between mb-10">
+                <div class="flex items-center gap-2">
+                    <div class="w-9 h-9 rounded-full bg-gradient-to-br from-rose_gold-500 to-rose_gold-300 flex items-center justify-center text-white font-playfair font-bold">P</div>
+                    <span class="font-playfair text-lg font-semibold text-slate_custom">PERLA</span>
+                </div>
+                <button id="closeMenu" class="w-9 h-9 rounded-full bg-rose_gold-50 flex items-center justify-center text-slate_custom hover:bg-rose_gold-100 transition-colors">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="flex flex-col gap-1">
+                <a href="#home" class="mobile-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-slate_custom font-semibold hover:bg-rose_gold-50 hover:text-rose_gold-600 transition-all">
+                    <i class="fas fa-home w-5 text-center text-rose_gold-400"></i>
+                    الرئيسية
+                </a>
+                <a href="#collections" class="mobile-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-slate_custom font-semibold hover:bg-rose_gold-50 hover:text-rose_gold-600 transition-all">
+                    <i class="fas fa-th-large w-5 text-center text-rose_gold-400"></i>
+                    المجموعات
+                </a>
+                <a href="#new-arrivals" class="mobile-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-slate_custom font-semibold hover:bg-rose_gold-50 hover:text-rose_gold-600 transition-all">
+                    <i class="fas fa-sparkles w-5 text-center text-rose_gold-400"></i>
+                    وصل حديثاً
+                </a>
+                <a href="#location" class="mobile-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-slate_custom font-semibold hover:bg-rose_gold-50 hover:text-rose_gold-600 transition-all">
+                    <i class="fas fa-map-marker-alt w-5 text-center text-rose_gold-400"></i>
+                    الموقع
+                </a>
+                <a href="#contact" class="mobile-nav-link flex items-center gap-3 px-4 py-3.5 rounded-xl text-slate_custom font-semibold hover:bg-rose_gold-50 hover:text-rose_gold-600 transition-all">
+                    <i class="fas fa-phone w-5 text-center text-rose_gold-400"></i>
+                    اتصل بنا
+                </a>
+            </div>
+            <div class="mt-10">
+                <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85"
+                   target="_blank"
+                   class="btn-whatsapp w-full text-white font-semibold px-6 py-3.5 rounded-2xl flex items-center justify-center gap-3 text-lg">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                    تواصل عبر واتساب
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="relative min-h-screen flex items-center overflow-hidden pt-20">
+        <!-- Background Image -->
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1920&q=80"
+                 alt="Boutique PERLA Fashion Display"
+                 class="w-full h-full object-cover"
+                 loading="eager">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+
+        <!-- Decorative Elements -->
+        <div class="absolute top-32 left-10 w-20 h-20 border-2 border-rose_gold-300/30 rounded-full animate-float hidden lg:block"></div>
+        <div class="absolute bottom-40 right-16 w-14 h-14 border-2 border-rose_gold-300/20 rounded-full animate-float delay-300 hidden lg:block"></div>
+        <div class="absolute top-1/2 left-1/4 w-2 h-2 bg-rose_gold-400 rounded-full animate-float delay-500 hidden lg:block"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl mr-0 md:mr-8 lg:mr-0">
+                <!-- Badge -->
+                <div class="animate-fade-in-down opacity-0 inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm border border-rose_gold-200 rounded-full px-5 py-2 mb-6 shadow-sm">
+                    <span class="w-2 h-2 bg-emerald_whatsapp rounded-full animate-pulse"></span>
+                    <span class="text-sm font-semibold text-slate_custom">مجموعة الخريف 2024 متوفرة الآن</span>
+                </div>
+
+                <!-- Main Headline -->
+                <h1 class="animate-fade-in-up opacity-0 delay-100 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate_custom leading-tight mb-6">
+                    تألقي بأجمل
+                    <br>
+                    <span class="shimmer-text">الأزياء والملابس</span>
+                    <br>
+                    العصرية
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="animate-fade-in-up opacity-0 delay-200 text-base sm:text-lg md:text-xl text-slate_custom/70 font-medium leading-relaxed mb-4 max-w-lg">
+                    مع <span class="font-playfair font-semibold text-rose_gold-600">بوتيك بيرلا</span> — وجهتك الأولى للأزياء الفاخرة في مستغانم
+                </p>
+
+                <!-- Rating -->
+                <div class="animate-fade-in-up opacity-0 delay-300 flex items-center gap-3 mb-8">
+                    <div class="flex items-center gap-1 star-rating text-sm">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="text-sm font-bold text-slate_custom">5.0</span>
+                    <span class="text-sm text-slate_custom/50">— تقييم مثالي من عملائنا</span>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="animate-fade-in-up opacity-0 delay-400 flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                    <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
+                       target="_blank"
+                       class="btn-whatsapp text-white font-bold px-8 py-4 rounded-2xl flex items-center gap-3 text-base shadow-lg w-full sm:w-auto justify-center">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        تسوقي الوصلات الجديدة عبر واتساب
+                    </a>
+                    <a href="#collections"
+                       class="btn-rose-gold text-white font-bold px-8 py-4 rounded-2xl flex items-center gap-3 text-base w-full sm:w-auto justify-center">
+                        <i class="fas fa-shopping-bag"></i>
+                        تصفحي المجموعات
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="animate-fade-in-up opacity-0 delay-500 flex items-center gap-8 mt-10 pt-8 border-t border-rose_gold-200/50">
+                    <div>
+                        <div class="text-2xl font-bold text-slate_custom font-playfair">+500</div>
+                        <div class="text-xs text-slate_custom/50 font-medium">قطعة حصرية</div>
+                    </div>
+                    <div class="w-px h-10 bg-rose_gold-200/50"></div>
+                    <div>
+                        <div class="text-2xl font-bold text-slate_custom font-playfair">+2000</div>
+                        <div class="text-xs text-slate_custom/50 font-medium">عميلة راضية</div>
+                    </div>
+                    <div class="w-px h-10 bg-rose_gold-200/50"></div>
+                    <div>
+                        <div class="text-2xl font-bold text-slate_custom font-playfair">5.0</div>
+                        <div class="text-xs text-slate_custom/50 font-medium">تقييم عام</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-fade-in opacity-0 delay-600">
+            <span class="text-xs text-slate_custom/40 font-medium">اكتشفي المزيد</span>
+            <div class="w-6 h-10 border-2 border-rose_gold-300/40 rounded-full flex justify-center pt-2">
+                <div class="w-1.5 h-3 bg-rose_gold-400 rounded-full animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURED COLLECTIONS ========== -->
+    <section id="collections" class="py-20 md:py-28 bg-cream-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block text-rose_gold-500 text-sm font-bold tracking-widest uppercase mb-3">Our Collections</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate_custom mb-4">
+                    مجموعاتنا <span class="shimmer-text">المميزة</span>
+                </h2>
+                <div class="section-divider mb-4"></div>
+                <p class="text-slate_custom/60 text-base md:text-lg max-w-xl mx-auto font-medium">
+                    اكتشفي أحدث صيحات الموضة مع تشكيلتنا الفاخرة من الملابس العصرية
+                </p>
+            </div>
+
+            <!-- Collections Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 md:gap-8">
+
+                <!-- Card 1 -->
+                <div class="collection-card bg-white rounded-3xl overflow-hidden shadow-sm reveal" style="transition-delay: 0.1s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80"
+                             alt="فساتين أنيقة"
+                             class="card-image w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="card-overlay absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-5">
+                            <span class="text-white text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-eye"></i>
+                                عرض سريع
+                            </span>
+                        </div>
+                        <!-- Rating Badge -->
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-3 py-1.5 flex items-center gap-1.5 badge-glow">
+                            <i class="fas fa-star text-rose_gold-400 text-xs"></i>
+                            <span class="text-sm font-bold text-slate_custom">5.0</span>
+                        </div>
+                        <!-- Heart -->
+                        <button class="heart-icon absolute top-4 left-4 w-9 h-9 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-slate_custom/60 shadow-sm" onclick="toggleHeart(this)">
+                            <i class="far fa-heart text-sm"></i>
+                        </button>
+                        <!-- Category Tag -->
+                        <div class="absolute bottom-4 right-4 bg-rose_gold-500/90 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                            الأكثر مبيعاً
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-slate_custom mb-1">فساتين سهرات فاخرة</h3>
+                        <p class="text-sm text-slate_custom/55 font-medium mb-3 leading-relaxed">فساتين بتصاميم عصرية وأقمشة حريرية فاخرة لكل المناسبات الخاصة</p>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%81%D8%B3%D8%A7%D8%AA%D9%8A%D9%86%20%D8%A7%D9%84%D8%B3%D9%87%D8%B1%D8%A7%D8%AA"
+                           target="_blank"
+                           class="btn-whatsapp w-full text-white font-bold py-3 rounded-2xl flex items-center justify-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i>
+                            اطلبي عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="collection-card bg-white rounded-3xl overflow-hidden shadow-sm reveal" style="transition-delay: 0.2s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?w=600&q=80"
+                             alt="ملابس كاجوال شيك"
+                             class="card-image w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="card-overlay absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-5">
+                            <span class="text-white text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-eye"></i>
+                                عرض سريع
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-3 py-1.5 flex items-center gap-1.5 badge-glow">
+                            <i class="fas fa-star text-rose_gold-400 text-xs"></i>
+                            <span class="text-sm font-bold text-slate_custom">5.0</span>
+                        </div>
+                        <button class="heart-icon absolute top-4 left-4 w-9 h-9 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-slate_custom/60 shadow-sm" onclick="toggleHeart(this)">
+                            <i class="far fa-heart text-sm"></i>
+                        </button>
+                        <div class="absolute bottom-4 right-4 bg-rose_gold-500/90 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                            تشكيلة مميزة
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-slate_custom mb-1">ملابس كاجوال أنيقة</h3>
+                        <p class="text-sm text-slate_custom/55 font-medium mb-3 leading-relaxed">طقم يومي مريح وأنيق بأقمشة عالية الجودة لإطلالة عصرية كل يوم</p>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%20%D8%A7%D9%84%D9%83%D8%A7%D8%AC%D9%88%D8%A7%D9%84"
+                           target="_blank"
+                           class="btn-whatsapp w-full text-white font-bold py-3 rounded-2xl flex items-center justify-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i>
+                            اطلبي عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="collection-card bg-white rounded-3xl overflow-hidden shadow-sm reveal" style="transition-delay: 0.3s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1539533113208-f6df8cc8b543?w=600&q=80"
+                             alt="معاطف شيك"
+                             class="card-image w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="card-overlay absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-5">
+                            <span class="text-white text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-eye"></i>
+                                عرض سريع
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-3 py-1.5 flex items-center gap-1.5 badge-glow">
+                            <i class="fas fa-star text-rose_gold-400 text-xs"></i>
+                            <span class="text-sm font-bold text-slate_custom">5.0</span>
+                        </div>
+                        <button class="heart-icon absolute top-4 left-4 w-9 h-9 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-slate_custom/60 shadow-sm" onclick="toggleHeart(this)">
+                            <i class="far fa-heart text-sm"></i>
+                        </button>
+                        <div class="absolute bottom-4 right-4 bg-rose_gold-500/90 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                            جديد
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-slate_custom mb-1">معاطف وبلوفرات فاخرة</h3>
+                        <p class="text-sm text-slate_custom/55 font-medium mb-3 leading-relaxed">معاطف بتصميم كلاسيكي عصري من أجود الأقمشة لموسم الشتاء</p>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B7%D9%81"
+                           target="_blank"
+                           class="btn-whatsapp w-full text-white font-bold py-3 rounded-2xl flex items-center justify-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i>
+                            اطلبي عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="collection-card bg-white rounded-3xl overflow-hidden shadow-sm reveal" style="transition-delay: 0.15s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1612336307429-8a898d10e223?w=600&q=80"
+                             alt="إكسسوارات فاخرة"
+                             class="card-image w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="card-overlay absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-5">
+                            <span class="text-white text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-eye"></i>
+                                عرض سريع
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-3 py-1.5 flex items-center gap-1.5 badge-glow">
+                            <i class="fas fa-star text-rose_gold-400 text-xs"></i>
+                            <span class="text-sm font-bold text-slate_custom">5.0</span>
+                        </div>
+                        <button class="heart-icon absolute top-4 left-4 w-9 h-9 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-slate_custom/60 shadow-sm" onclick="toggleHeart(this)">
+                            <i class="far fa-heart text-sm"></i>
+                        </button>
+                        <div class="absolute bottom-4 right-4 bg-rose_gold-500/90 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                            حصري
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-slate_custom mb-1">إكسسوارات وأناقة</h3>
+                        <p class="text-sm text-slate_custom/55 font-medium mb-3 leading-relaxed">شنط، أحذية وإكسسوارات تكمّل إطلالتك بإلماس ورونق فاخر</p>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A5%D9%83%D8%B3%D8%B3%D9%88%D8%A7%D8%B1%D8%A7%D8%AA"
+                           target="_blank"
+                           class="btn-whatsapp w-full text-white font-bold py-3 rounded-2xl flex items-center justify-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i>
+                            اطلبي عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="collection-card bg-white rounded-3xl overflow-hidden shadow-sm reveal" style="transition-delay: 0.25s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80"
+                             alt="عبايات عصرية"
+                             class="card-image w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="card-overlay absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-5">
+                            <span class="text-white text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-eye"></i>
+                                عرض سريع
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-3 py-1.5 flex items-center gap-1.5 badge-glow">
+                            <i class="fas fa-star text-rose_gold-400 text-xs"></i>
+                            <span class="text-sm font-bold text-slate_custom">5.0</span>
+                        </div>
+                        <button class="heart-icon absolute top-4 left-4 w-9 h-9 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-slate_custom/60 shadow-sm" onclick="toggleHeart(this)">
+                            <i class="far fa-heart text-sm"></i>
+                        </button>
+                        <div class="absolute bottom-4 right-4 bg-rose_gold-500/90 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                            مطلوب بكثرة
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-slate_custom mb-1">عبايات وتقليد جزائري</h3>
+                        <p class="text-sm text-slate_custom/55 font-medium mb-3 leading-relaxed">عبايات بتطريز يدوي فاخر وقماش كاريزما لمناسباتك الأهم</p>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%B9%D8%A8%D8%A7%D9%8A%D8%A7%D8%AA"
+                           target="_blank"
+                           class="btn-whatsapp w-full text-white font-bold py-3 rounded-2xl flex items-center justify-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i>
+                            اطلبي عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="collection-card bg-white rounded-3xl overflow-hidden shadow-sm reveal" style="transition-delay: 0.35s;">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=80"
+                             alt="أطقم رسمية"
+                             class="card-image w-full h-full object-cover"
+                             loading="lazy">
+                        <div class="card-overlay absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-5">
+                            <span class="text-white text-sm font-bold flex items-center gap-2">
+                                <i class="fas fa-eye"></i>
+                                عرض سريع
+                            </span>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm rounded-2xl px-3 py-1.5 flex items-center gap-1.5 badge-glow">
+                            <i class="fas fa-star text-rose_gold-400 text-xs"></i>
+                            <span class="text-sm font-bold text-slate_custom">5.0</span>
+                        </div>
+                        <button class="heart-icon absolute top-4 left-4 w-9 h-9 bg-white/90 backdrop-blur-sm rounded-full flex items-center justify-center text-slate_custom/60 shadow-sm" onclick="toggleHeart(this)">
+                            <i class="far fa-heart text-sm"></i>
+                        </button>
+                        <div class="absolute bottom-4 right-4 bg-rose_gold-500/90 backdrop-blur-sm text-white text-xs font-bold px-3 py-1.5 rounded-full">
+                            فاخر
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="text-lg font-bold text-slate_custom mb-1">أطقم رسمية سليك</h3>
+                        <p class="text-sm text-slate_custom/55 font-medium mb-3 leading-relaxed">أطقم رسمية بقصات أنيقة وألوان كلاسيكية لسيدات الأعمال</p>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D8%A3%D8%B7%D9%82%D9%85%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9"
+                           target="_blank"
+                           class="btn-whatsapp w-full text-white font-bold py-3 rounded-2xl flex items-center justify-center gap-2 text-sm">
+                            <i class="fab fa-whatsapp"></i>
+                            اطلبي عبر واتساب
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEW ARRIVALS BANNER ========== -->
+    <section id="new-arrivals" class="relative py-24 md:py-32 overflow-hidden">
+        <!-- Background -->
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1920&q=80"
+                 alt="New Arrivals Background"
+                 class="w-full h-full object-cover"
+                 loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-l from-slate_custom/90 via-slate_custom/80 to-slate_custom/70"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-xl reveal">
+                <span class="inline-flex items-center gap-2 bg-rose_gold-500/20 border border-rose_gold-400/30 rounded-full px-4 py-1.5 mb-6">
+                    <i class="fas fa-sparkles text-rose_gold-400 text-xs"></i>
+                    <span class="text-rose_gold-300 text-sm font-bold">New Arrivals</span>
+                </span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-5 leading-tight">
+                    وصل حديثاً
+                    <br>
+                    <span class="shimmer-text">تشكيلة الخريف</span>
+                </h2>
+                <p class="text-white/70 text-base md:text-lg font-medium leading-relaxed mb-8">
+                    اكتشفي أحدث التصاميم التي وصلت للتو من أرقى الدور الأوروبية. قطع حصرية بكميات محدودة — لا تفوّتيها!
+                </p>
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                    <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B1%D8%A4%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B5%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9"
+                       target="_blank"
+                       class="btn-whatsapp text-white font-bold px-8 py-4 rounded-2xl flex items-center gap-3 text-base shadow-lg w-full sm:w-auto justify-center">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        اطلبي الوصلات الجديدة
+                    </a>
+                    <a href="tel:+213559579301"
+                       class="bg-white/10 backdrop-blur-sm border border-white/20 text-white font-bold px-8 py-4 rounded-2xl flex items-center gap-3 text-base w-full sm:w-auto justify-center hover:bg-white/20 transition-colors">
+                        <i class="fas fa-phone"></i>
+                        اتصلي الآن
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Decorative circles -->
+        <div class="absolute -bottom-20 -left-20 w-60 h-60 border border-rose_gold-400/10 rounded-full hidden lg:block"></div>
+        <div class="absolute -top-10 -left-10 w-40 h-40 border border-rose_gold-400/10 rounded-full hidden lg:block"></div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section class="py-20 md:py-28 bg-cream-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block text-rose_gold-500 text-sm font-bold tracking-widest uppercase mb-3">Why Choose Us</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate_custom mb-4">
+                    لماذا <span class="shimmer-text">بيرلا</span>؟
+                </h2>
+                <div class="section-divider mb-4"></div>
+                <p class="text-slate_custom/60 text-base md:text-lg max-w-xl mx-auto font-medium">
+                    نلتزم بتقديم تجربة تسوق استثنائية تجعلك دائماً في أبهى حلة
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 -->
+                <div class="info-card bg-white rounded-3xl p-7 text-center reveal" style="transition-delay: 0.1s;">
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center">
+                        <i class="fas fa-gem text-rose_gold-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate_custom mb-2">جودة فاخرة</h3>
+                    <p class="text-sm text-slate_custom/55 font-medium leading-relaxed">أقمشة مميزة من أرقى المصادر العالمية تضمن لك الراحة والأناقة</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="info-card bg-white rounded-3xl p-7 text-center reveal" style="transition-delay: 0.2s;">
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center">
+                        <i class="fas fa-fire text-rose_gold-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate_custom mb-2">أحدث الصيحات</h3>
+                    <p class="text-sm text-slate_custom/55 font-medium leading-relaxed">نواكب أحدث اتجاهات الموضة العالمية ونختار لك الأفضل دائماً</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="info-card bg-white rounded-3xl p-7 text-center reveal" style="transition-delay: 0.3s;">
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center">
+                        <i class="fas fa-truck text-rose_gold-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate_custom mb-2">توصيل سريع</h3>
+                    <p class="text-sm text-slate_custom/55 font-medium leading-relaxed">نوصل طلباتك لكل ولايات الجزائر بسرعة وأمان مع تتبع الشحنة</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="info-card bg-white rounded-3xl p-7 text-center reveal" style="transition-delay: 0.4s;">
+                    <div class="w-16 h-16 mx-auto mb-5 rounded-2xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center">
+                        <i class="fas fa-heart text-rose_gold-500 text-2xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate_custom mb-2">خدمة مميزة</h3>
+                    <p class="text-sm text-slate_custom/55 font-medium leading-relaxed">فريق متخصص يساعدك في اختيار الإطلالة المناسبة لكل مناسبة</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BOUTIQUE INFO & MAP ========== -->
+    <section id="location" class="py-20 md:py-28 bg-cream-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block text-rose_gold-500 text-sm font-bold tracking-widest uppercase mb-3">Visit Us</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate_custom mb-4">
+                    زوري <span class="shimmer-text">بوتيكنا</span>
+                </h2>
+                <div class="section-divider mb-4"></div>
+                <p class="text-slate_custom/60 text-base md:text-lg max-w-xl mx-auto font-medium">
+                    نستقبلك في boutique PERLA بمستغانم لتجربة تسوق لا تُنسى
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+                <!-- Info Cards -->
+                <div class="space-y-5 reveal">
+                    <!-- Boutique Name -->
+                    <div class="info-card bg-white rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-store text-rose_gold-500 text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm text-slate_custom/50 font-semibold mb-1">اسم المحل</h3>
+                            <p class="text-lg font-bold text-slate_custom">Boutique PERLA mostagnem</p>
+                            <p class="text-base font-semibold text-rose_gold-600 mt-0.5">بوتيك بيرلا — مستغانم</p>
+                        </div>
+                    </div>
+
+                    <!-- Category -->
+                    <div class="info-card bg-white rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-tshirt text-rose_gold-500 text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm text-slate_custom/50 font-semibold mb-1">التصنيف</h3>
+                            <p class="text-lg font-bold text-slate_custom">Clothing Store / Fashion Boutique</p>
+                            <p class="text-base font-semibold text-rose_gold-600 mt-0.5">متجر ملابس / بوتيك أزياء</p>
+                        </div>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="info-card bg-white rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-star text-rose_gold-500 text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm text-slate_custom/50 font-semibold mb-1">التقييم</h3>
+                            <div class="flex items-center gap-2 mb-1">
+                                <div class="flex items-center gap-0.5 star-rating text-lg">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="text-2xl font-bold text-slate_custom font-playfair">5.0</span>
+                            </div>
+                            <p class="text-sm font-semibold text-emerald-600 flex items-center gap-1">
+                                <i class="fas fa-check-circle text-xs"></i>
+                                تقييم مثالي — جودة استثنائية
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- City -->
+                    <div class="info-card bg-white rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-city text-rose_gold-500 text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm text-slate_custom/50 font-semibold mb-1">المدينة</h3>
+                            <p class="text-lg font-bold text-slate_custom">Mostaganem</p>
+                            <p class="text-base font-semibold text-rose_gold-600 mt-0.5">مستغانم — الجزائر</p>
+                        </div>
+                    </div>
+
+                    <!-- Address -->
+                    <div class="info-card bg-white rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose_gold-50 to-rose_gold-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-map-marker-alt text-rose_gold-500 text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm text-slate_custom/50 font-semibold mb-1">العنوان</h3>
+                            <p class="text-base font-bold text-slate_custom leading-relaxed">W3JQ+83R, Lahoual Cheref St, Mostaganem, Algeria</p>
+                            <p class="text-sm font-semibold text-slate_custom/60 mt-1">شارع لحوال شريف، مستغانم</p>
+                        </div>
+                    </div>
+
+                    <!-- Phone -->
+                    <div id="contact" class="info-card bg-white rounded-2xl p-6 flex items-start gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-emerald-50 to-emerald-100 flex items-center justify-center flex-shrink-0 mt-0.5">
+                            <i class="fas fa-phone text-emerald-500 text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-sm text-slate_custom/50 font-semibold mb-1">الهاتف</h3>
+                            <a href="tel:+213559579301" class="text-xl font-bold text-slate_custom hover:text-rose_gold-600 transition-colors" dir="ltr">
+                                +213 559 579 301
+                            </a>
+                            <p class="text-sm font-semibold text-emerald-600 mt-1 flex items-center gap-1">
+                                <i class="fab fa-whatsapp text-xs"></i>
+                                متاح عبر واتساب أيضاً
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="reveal" style="transition-delay: 0.2s;">
+                    <div class="map-container h-full min-h-[400px] lg:min-h-[650px] bg-cream-200 relative">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3197.5!2d0.0865765!3d35.930858!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128203cbd3363ad1%3A0xd74478c17aca13b3!2sBoutique%20PERLA%20mostagnem!5e0!3m2!1sar!2sdz!4v1700000000000!5m2!1sar!2sdz"
+                            width="100%"
+                            height="100%"
+                            style="border:0; min-height: 400px;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            class="rounded-2xl"
+                            title="موقع بوتيك بيرلا مستغانم على الخريطة">
+                        </iframe>
+                        <!-- Map Overlay Link for Mobile -->
+                        <a href="https://www.google.com/maps/place/Boutique+PERLA+mostagnem/data=!4m7!3m6!1s0x128203cbd3363ad1:0xd74478c17aca13b3!8m2!3d35.930858!4d0.0887765!16s%2Fg%2F11h764nhhx!19sChIJ0To208sDghIRsxPKesF4RNc"
+                           target="_blank"
+                           class="absolute bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:w-auto btn-rose-gold text-white font-bold px-6 py-3 rounded-2xl flex items-center justify-center gap-2 text-sm shadow-lg">
+                            <i class="fas fa-directions"></i>
+                            افتحي الخريطة
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section class="py-20 md:py-24 bg-gradient-to-br from-rose_gold-500 via-rose_gold-400 to-rose_gold-300 relative overflow-hidden">
+        <!-- Decorative elements -->
+        <div class="absolute top-0 left-0 w-72 h-72 bg-white/10 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+        <div class="absolute bottom-0 right-0 w-96 h-96 bg-white/5 rounded-full translate-x-1/3 translate-y-1/3"></div>
+        <div class="absolute top-1/2 left-1/3 w-3 h-3 bg-white/30 rounded-full animate-float"></div>
+        <div class="absolute top-1/4 right-1/4 w-2 h-2 bg-white/20 rounded-full animate-float delay-300"></div>
+
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+            <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-full px-5 py-2 mb-6">
+                <i class="fab fa-whatsapp text-white text-lg"></i>
+                <span class="text-white text-sm font-bold">تواصلي معنا الآن</span>
+            </div>
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white mb-5 leading-tight">
+                جاهزة لتجديد خزانتك؟
+            </h2>
+            <p class="text-white/85 text-base md:text-lg font-medium leading-relaxed mb-10 max-w-2xl mx-auto">
+                تواصلي معنا عبر واتساب للحصول على استشارة مجانية واختيار القطع المثالية التي تناسب ذوقك وميزانيتك
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85"
+                   target="_blank"
+                   class="bg-white text-rose_gold-600 font-bold px-10 py-4 rounded-2xl flex items-center gap-3 text-base shadow-xl hover:shadow-2xl hover:scale-105 transition-all w-full sm:w-auto justify-center">
+                    <i class="fab fa-whatsapp text-xl text-emerald-500"></i>
+                    تواصلي عبر واتساب
+                </a>
+                <a href="tel:+213559579301"
+                   class="bg-white/15 backdrop-blur-sm border-2 border-white/40 text-white font-bold px-10 py-4 rounded-2xl flex items-center gap-3 text-base hover:bg-white/25 transition-all w-full sm:w-auto justify-center">
+                    <i class="fas fa-phone"></i>
+                    اتصلي مباشرة
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-slate_custom text-white">
+        <!-- Main Footer -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+                <!-- Brand -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 mb-5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose_gold-500 to-rose_gold-300 flex items-center justify-center text-white font-playfair font-bold text-lg">P</div>
+                        <div>
+                            <div class="font-playfair text-lg font-semibold">Boutique PERLA</div>
+                            <div class="text-xs text-rose_gold-400 font-medium">مستغانم</div>
+                        </div>
+                    </div>
+                    <p class="text-white/50 text-sm font-medium leading-relaxed mb-5">
+                        وجهتك الأولى للأزياء الفاخرة والملابس العصرية في مستغانم. نقدم لك أرقى التصاميم بأجود الأقمشة.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="https://api.whatsapp.com/send?phone=213559579301" target="_blank"
+                           class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white/70 hover:bg-emerald-500 hover:text-white transition-all">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="tel:+213559579301"
+                           class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white/70 hover:bg-rose_gold-500 hover:text-white transition-all">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                        <a href="https://www.google.com/maps/place/Boutique+PERLA+mostagnem/" target="_blank"
+                           class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white/70 hover:bg-rose_gold-500 hover:text-white transition-all">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-base font-bold mb-5 text-white flex items-center gap-2">
+                        <span class="w-8 h-0.5 bg-rose_gold-500 rounded"></span>
+                        روابط سريعة
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-white/50 text-sm font-medium hover:text-rose_gold-400 transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>الرئيسية</a></li>
+                        <li><a href="#collections" class="text-white/50 text-sm font-medium hover:text-rose_gold-400 transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>المجموعات</a></li>
+                        <li><a href="#new-arrivals" class="text-white/50 text-sm font-medium hover:text-rose_gold-400 transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>وصل حديثاً</a></li>
+                        <li><a href="#location" class="text-white/50 text-sm font-medium hover:text-rose_gold-400 transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>الموقع</a></li>
+                        <li><a href="#contact" class="text-white/50 text-sm font-medium hover:text-rose_gold-400 transition-colors flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>اتصل بنا</a></li>
+                    </ul>
+                </div>
+
+                <!-- Collections -->
+                <div>
+                    <h3 class="text-base font-bold mb-5 text-white flex items-center gap-2">
+                        <span class="w-8 h-0.5 bg-rose_gold-500 rounded"></span>
+                        المجموعات
+                    </h3>
+                    <ul class="space-y-3">
+                        <li><span class="text-white/50 text-sm font-medium flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>فساتين سهرات</span></li>
+                        <li><span class="text-white/50 text-sm font-medium flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>ملابس كاجوال</span></li>
+                        <li><span class="text-white/50 text-sm font-medium flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>معاطف وبلوفرات</span></li>
+                        <li><span class="text-white/50 text-sm font-medium flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>إكسسوارات</span></li>
+                        <li><span class="text-white/50 text-sm font-medium flex items-center gap-2"><i class="fas fa-chevron-left text-[10px] text-rose_gold-500/50"></i>عبايات تقليد</span></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-base font-bold mb-5 text-white flex items-center gap-2">
+                        <span class="w-8 h-0.5 bg-rose_gold-500 rounded"></span>
+                        تواصل معنا
+                    </h3>
+                    <div class="space-y-4">
+                        <a href="tel:+213559579301" class="flex items-start gap-3 text-white/50 text-sm font-medium hover:text-rose_gold-400 transition-colors">
+                            <i class="fas fa-phone mt-1 text-rose_gold-500/70"></i>
+                            <span dir="ltr">+213 559 579 301</span>
+                        </a>
+                        <div class="flex items-start gap-3 text-white/50 text-sm font-medium">
+                            <i class="fas fa-map-marker-alt mt-1 text-rose_gold-500/70"></i>
+                            <span>شارع لحوال شريف، مستغانم، الجزائر</span>
+                        </div>
+                        <div class="flex items-start gap-3 text-white/50 text-sm font-medium">
+                            <i class="fas fa-clock mt-1 text-rose_gold-500/70"></i>
+                            <span>السبت - الخميس: 9:00 ص - 8:00 م</span>
+                        </div>
+                        <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85"
+                           target="_blank"
+                           class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-400 text-sm font-bold px-4 py-2.5 rounded-xl hover:bg-emerald-500/30 transition-colors mt-2">
+                            <i class="fab fa-whatsapp"></i>
+                            أرسلي رسالة واتساب
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <p class="text-white/35 text-sm font-medium">
+                    © <span id="currentYear"></span> Boutique PERLA mostagnem. جميع الحقوق محفوظة.
+                </p>
+                <p class="text-white/25 text-xs font-medium">
+                    صُمم بـ <i class="fas fa-heart text-rose_gold-500 text-[10px] mx-0.5"></i> لمحبي الأناقة
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
+    <a href="https://api.whatsapp.com/send?phone=213559579301&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85"
+       target="_blank"
+       class="floating-whatsapp"
+       aria-label="تواصل عبر واتساب">
+        <span class="pulse-ring"></span>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ========== TOAST NOTIFICATION ========== -->
+    <div id="toast" class="fixed top-24 left-1/2 -translate-x-1/2 z-[10000] bg-slate_custom text-white px-6 py-3 rounded-2xl shadow-2xl flex items-center gap-3 text-sm font-semibold opacity-0 -translate-y-4 transition-all duration-400 pointer-events-none">
+        <i class="fas fa-heart text-rose_gold-400"></i>
+        <span id="toastMessage">تمت الإضافة إلى المفضلة</span>
+    </div>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // Set current year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // ===== Navbar Scroll Effect =====
+        const navbar = document.getElementById('navbar');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            if (currentScroll > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+            lastScroll = currentScroll;
+        });
+
+        // ===== Mobile Menu =====
+        const menuBtn = document.getElementById('menuBtn');
+        const closeMenuBtn = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuOverlay = document.getElementById('menuOverlay');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function openMenu() {
+            mobileMenu.classList.add('open');
+            menuOverlay.classList.remove('hidden');
+            requestAnimationFrame(() => {
+                menuOverlay.style.opacity = '1';
+            });
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu() {
+            mobileMenu.classList.remove('open');
+            menuOverlay.style.opacity = '0';
+            setTimeout(() => {
+                menuOverlay.classList.add('hidden');
+            }, 300);
+            document.body.style.overflow = '';
+        }
+
+        menuBtn.addEventListener('click', openMenu);
+        closeMenuBtn.addEventListener('click', closeMenu);
+        menuOverlay.addEventListener('click', closeMenu);
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', closeMenu);
+        });
+
+        // ===== Active Nav Link on Scroll =====
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function updateActiveLink() {
+            const scrollPos = window.scrollY + 120;
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+
+                if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                    navLinks.forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === '#' + sectionId) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+        }
+        window.addEventListener('scroll', updateActiveLink);
+
+        // ===== Scroll Reveal Animation =====
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ===== Heart Toggle =====
+        function toggleHeart(btn) {
+            const icon = btn.querySelector('i');
+            const isLiked = btn.classList.contains('liked');
+
+            if (isLiked) {
+                btn.classList.remove('liked');
+                icon.classList.remove('fas');
+                icon.classList.add('far');
+                showToast('تمت الإزالة من المفضلة');
+            } else {
+                btn.classList.add('liked');
+                icon.classList.remove('far');
+                icon.classList.add('fas');
+                btn.style.transform = 'scale(1.3)';
+                setTimeout(() => {
+                    btn.style.transform = 'scale(1)';
+                }, 200);
+                showToast('تمت الإضافة إلى المفضلة ❤️');
+            }
+        }
+
+        // ===== Toast Notification =====
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+            toastMessage.textContent = message;
+
+            toast.style.opacity = '1';
+            toast.style.transform = 'translateX(-50%) translateY(0)';
+            toast.style.pointerEvents = 'auto';
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateX(-50%) translateY(-16px)';
+                toast.style.pointerEvents = 'none';
+            }, 2500);
+        }
+
+        // ===== Smooth scroll for anchor links =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 80;
+                    window.scrollTo({
+                        top: offsetTop,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // ===== Image fallback handling =====
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.style.background = 'linear-gradient(135deg, #f5e6d0, #faf2e5)';
+                this.alt = 'صورة غير متوفرة';
+            });
+        });
+    </script>
+</body>
+</html>
